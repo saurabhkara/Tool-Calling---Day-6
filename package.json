@@ -1,0 +1,20 @@
+{
+  "name": "6-tool-calling",
+  "version": "1.0.0",
+  "description": "Understanding Tool Calling in LLM",
+  "homepage": "https://github.com/saurabhkara/Tool-Calling---Day-6#readme",
+  "bugs": {
+    "url": "https://github.com/saurabhkara/Tool-Calling---Day-6/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/saurabhkara/Tool-Calling---Day-6.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  }
+}
